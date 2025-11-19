@@ -1,7 +1,0 @@
-{"timestamp":"2025-11-19T06:15:39.977473Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
-{"timestamp":"2025-11-19T06:15:39.980884Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/master.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
-{"timestamp":"2025-11-19T06:15:43.854408Z","level":"info","event":"Write File failed: An error occurred (InvalidBucketName) when calling the PutObject operation: The specified bucket is not valid.","logger":"task.stdout"}
-{"timestamp":"2025-11-19T06:15:43.873439Z","level":"info","event":"Write File failed: An error occurred (InvalidBucketName) when calling the PutObject operation: The specified bucket is not valid.","logger":"task.stdout"}
-{"timestamp":"2025-11-19T06:15:43.874032Z","level":"info","event":"Dataset 'patents' extracted and uploaded to S3.","logger":"task.stdout"}
-{"timestamp":"2025-11-19T06:15:43.874418Z","level":"info","event":"Metadata saved to '/bronze/year=2025/month=11/day=19/patents_metadata.json'.","logger":"task.stdout"}
-{"timestamp":"2025-11-19T06:15:43.876072Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}

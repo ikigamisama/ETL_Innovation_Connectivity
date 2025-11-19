@@ -1,5 +1,0 @@
-{"timestamp":"2025-11-19T12:39:53.982194Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
-{"timestamp":"2025-11-19T12:39:53.989787Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/master.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
-{"timestamp":"2025-11-19T12:39:56.496224Z","level":"info","event":"AWS Connection (conn_id='aws_default', conn_type='aws') credentials retrieved from extra.","logger":"airflow.providers.amazon.aws.utils.connection_wrapper.AwsConnectionWrapper","filename":"connection_wrapper.py","lineno":334}
-{"timestamp":"2025-11-19T12:39:56.802370Z","level":"info","event":"Bucket \"innovation-connectivity\" does not exist","logger":"airflow.task.hooks.airflow.providers.amazon.aws.hooks.s3.S3Hook","filename":"s3.py","lineno":318}
-{"timestamp":"2025-11-19T12:39:56.828869Z","level":"info","event":"Created bucket with name: innovation-connectivity","logger":"airflow.task.operators.airflow.providers.amazon.aws.operators.s3.S3CreateBucketOperator","filename":"s3.py","lineno":81}

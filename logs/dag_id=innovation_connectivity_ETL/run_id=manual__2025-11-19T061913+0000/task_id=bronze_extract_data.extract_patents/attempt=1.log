@@ -1,5 +1,0 @@
-{"timestamp":"2025-11-19T06:19:22.609390Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
-{"timestamp":"2025-11-19T06:19:22.611088Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/master.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
-{"timestamp":"2025-11-19T06:19:25.419759Z","level":"info","event":"Dataset 'patents' extracted and uploaded to S3.","logger":"task.stdout"}
-{"timestamp":"2025-11-19T06:19:25.420267Z","level":"info","event":"Metadata saved to '/bronze/year=2025/month=11/day=19/patents_metadata.json'.","logger":"task.stdout"}
-{"timestamp":"2025-11-19T06:19:25.422999Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
