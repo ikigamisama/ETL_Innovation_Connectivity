@@ -1,0 +1,143 @@
+{"timestamp":"2025-11-19T12:40:08.553452Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-19T12:40:08.554463Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/master.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-19T12:40:10.380742Z","level":"info","event":"✅ Loaded master metadata: 8 datasets","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.381067Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.381297Z","level":"info","event":"📊 Validating dataset: gdp","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.381594Z","level":"info","event":"  ✓ Check 1: File exists and readable...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.390518Z","level":"info","event":"    ✅ Loaded 7311 rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.390950Z","level":"info","event":"  ✓ Check 2: Row count validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.391283Z","level":"info","event":"    ✅ Row count OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.391727Z","level":"info","event":"  ✓ Check 3: MD5 integrity check...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.392101Z","level":"info","event":"    ✅ MD5 hash OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.392446Z","level":"info","event":"  ✓ Check 4: Required columns present...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.392698Z","level":"info","event":"    ✅ Required columns OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.392907Z","level":"info","event":"  ✓ Check 5: Minimum rows...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.393118Z","level":"info","event":"    ✅ Enough rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.393335Z","level":"info","event":"  ✓ Check 6: Year column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.393672Z","level":"info","event":"    ✅ Year column OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.393908Z","level":"info","event":"  ✓ Check 7: Metric column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.394141Z","level":"info","event":"    ✅ Metric 'ny_gdp_pcap_pp_kd' found (99.0% complete)","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.394432Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.395054Z","level":"info","event":"📊 Validating dataset: internet_penetration","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.395311Z","level":"info","event":"  ✓ Check 1: File exists and readable...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.399493Z","level":"info","event":"    ✅ Loaded 7151 rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.399758Z","level":"info","event":"  ✓ Check 2: Row count validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.399986Z","level":"info","event":"    ✅ Row count OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.400197Z","level":"info","event":"  ✓ Check 3: MD5 integrity check...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.400447Z","level":"info","event":"    ✅ MD5 hash OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.400729Z","level":"info","event":"  ✓ Check 4: Required columns present...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.400915Z","level":"info","event":"    ✅ Required columns OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.401087Z","level":"info","event":"  ✓ Check 5: Minimum rows...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.401303Z","level":"info","event":"    ✅ Enough rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.401482Z","level":"info","event":"  ✓ Check 6: Year column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.401730Z","level":"info","event":"    ✅ Year column OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.401929Z","level":"info","event":"  ✓ Check 7: Metric column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.402130Z","level":"info","event":"    ✅ Metric 'it_net_user_zs' found (100.0% complete)","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.402361Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.402626Z","level":"info","event":"📊 Validating dataset: mobile_subscriptions","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.402873Z","level":"info","event":"  ✓ Check 1: File exists and readable...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.410682Z","level":"info","event":"    ✅ Loaded 11045 rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.411026Z","level":"info","event":"  ✓ Check 2: Row count validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.411276Z","level":"info","event":"    ✅ Row count OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.411546Z","level":"info","event":"  ✓ Check 3: MD5 integrity check...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.411802Z","level":"info","event":"    ✅ MD5 hash OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.412020Z","level":"info","event":"  ✓ Check 4: Required columns present...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.412247Z","level":"info","event":"    ✅ Required columns OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.412445Z","level":"info","event":"  ✓ Check 5: Minimum rows...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.412663Z","level":"info","event":"    ✅ Enough rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.412862Z","level":"info","event":"  ✓ Check 6: Year column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.413054Z","level":"info","event":"    ✅ Year column OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.413232Z","level":"info","event":"  ✓ Check 7: Metric column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.413421Z","level":"info","event":"    ✅ Metric 'it_cel_sets_p2' found (100.0% complete)","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.413686Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.413945Z","level":"info","event":"📊 Validating dataset: patents","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.414194Z","level":"info","event":"  ✓ Check 1: File exists and readable...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.418477Z","level":"info","event":"    ✅ Loaded 4276 rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.418801Z","level":"info","event":"  ✓ Check 2: Row count validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.419161Z","level":"info","event":"    ✅ Row count OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.419440Z","level":"info","event":"  ✓ Check 3: MD5 integrity check...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.419698Z","level":"info","event":"    ✅ MD5 hash OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.419962Z","level":"info","event":"  ✓ Check 4: Required columns present...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.420223Z","level":"info","event":"    ✅ Required columns OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.420440Z","level":"info","event":"  ✓ Check 5: Minimum rows...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.420660Z","level":"info","event":"    ✅ Enough rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.420879Z","level":"info","event":"  ✓ Check 6: Year column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.421085Z","level":"info","event":"    ✅ Year column OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.421298Z","level":"info","event":"  ✓ Check 7: Metric column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.421560Z","level":"info","event":"    ✅ Metric 'ip_pat_resd' found (100.0% complete)","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.421787Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.422002Z","level":"info","event":"📊 Validating dataset: population","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.422212Z","level":"info","event":"  ✓ Check 1: File exists and readable...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.445906Z","level":"info","event":"    ✅ Loaded 58824 rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.446320Z","level":"info","event":"  ✓ Check 2: Row count validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.446616Z","level":"info","event":"    ✅ Row count OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.446888Z","level":"info","event":"  ✓ Check 3: MD5 integrity check...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.448106Z","level":"info","event":"    ✅ MD5 hash OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.448363Z","level":"info","event":"  ✓ Check 4: Required columns present...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.448684Z","level":"info","event":"    ✅ Required columns OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.448975Z","level":"info","event":"  ✓ Check 5: Minimum rows...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.449226Z","level":"info","event":"    ✅ Enough rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.449442Z","level":"info","event":"  ✓ Check 6: Year column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.449654Z","level":"info","event":"    ✅ Year column OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.449862Z","level":"info","event":"  ✓ Check 7: Metric column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.450104Z","level":"info","event":"    ✅ Metric 'population_historical' found (100.0% complete)","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.450307Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.450520Z","level":"info","event":"📊 Validating dataset: publications","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.450740Z","level":"info","event":"  ✓ Check 1: File exists and readable...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.456554Z","level":"info","event":"    ✅ Loaded 5670 rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.456931Z","level":"info","event":"  ✓ Check 2: Row count validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.457261Z","level":"info","event":"    ✅ Row count OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.457540Z","level":"info","event":"  ✓ Check 3: MD5 integrity check...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.457793Z","level":"info","event":"    ✅ MD5 hash OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.458090Z","level":"info","event":"  ✓ Check 4: Required columns present...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.458387Z","level":"info","event":"    ✅ Required columns OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.458675Z","level":"info","event":"  ✓ Check 5: Minimum rows...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.458931Z","level":"info","event":"    ✅ Enough rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.459226Z","level":"info","event":"  ✓ Check 6: Year column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.459422Z","level":"info","event":"    ✅ Year column OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.459606Z","level":"info","event":"  ✓ Check 7: Metric column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.459883Z","level":"info","event":"    ✅ Metric 'ip_jrn_artc_sc' found (100.0% complete)","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.460152Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.460380Z","level":"info","event":"📊 Validating dataset: rd_researchers","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.460639Z","level":"info","event":"  ✓ Check 1: File exists and readable...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.463994Z","level":"info","event":"    ✅ Loaded 2076 rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.464286Z","level":"info","event":"  ✓ Check 2: Row count validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.464600Z","level":"info","event":"    ✅ Row count OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.464825Z","level":"info","event":"  ✓ Check 3: MD5 integrity check...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.465013Z","level":"info","event":"    ✅ MD5 hash OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.465201Z","level":"info","event":"  ✓ Check 4: Required columns present...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.465399Z","level":"info","event":"    ✅ Required columns OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.465633Z","level":"info","event":"  ✓ Check 5: Minimum rows...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.465846Z","level":"info","event":"    ✅ Enough rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.466038Z","level":"info","event":"  ✓ Check 6: Year column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.466242Z","level":"info","event":"    ✅ Year column OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.466453Z","level":"info","event":"  ✓ Check 7: Metric column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.466800Z","level":"info","event":"    ✅ Metric 'sp_pop_scie_rd_p6' found (100.0% complete)","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.467050Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.467305Z","level":"info","event":"📊 Validating dataset: rd_spending","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.467574Z","level":"info","event":"  ✓ Check 1: File exists and readable...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.470968Z","level":"info","event":"    ✅ Loaded 2605 rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.471318Z","level":"info","event":"  ✓ Check 2: Row count validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.471563Z","level":"info","event":"    ✅ Row count OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.471792Z","level":"info","event":"  ✓ Check 3: MD5 integrity check...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.472085Z","level":"info","event":"    ✅ MD5 hash OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.472313Z","level":"info","event":"  ✓ Check 4: Required columns present...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.472528Z","level":"info","event":"    ✅ Required columns OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.472779Z","level":"info","event":"  ✓ Check 5: Minimum rows...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.473023Z","level":"info","event":"    ✅ Enough rows","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.473243Z","level":"info","event":"  ✓ Check 6: Year column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.473500Z","level":"info","event":"    ✅ Year column OK","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.473751Z","level":"info","event":"  ✓ Check 7: Metric column validation...","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.474007Z","level":"info","event":"    ✅ Metric 'gb_xpd_rsdv_gd_zs' found (100.0% complete)","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.474241Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.474545Z","level":"info","event":"============================================================","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.474853Z","level":"info","event":"📋 VALIDATION SUMMARY","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.475126Z","level":"info","event":"============================================================","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.475394Z","level":"info","event":"Total datasets:  8","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.475668Z","level":"info","event":"Passed:          8","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.475948Z","level":"info","event":"Failed:          0","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.476238Z","level":"info","event":"Warnings:        0","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.476543Z","level":"info","event":"Errors:          0","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.481814Z","level":"info","event":"💾 Validation report saved to: bronze/validation_report_20251119.json","logger":"task.stdout"}
+{"timestamp":"2025-11-19T12:40:10.482054Z","level":"info","event":"Done. Returned value was: {'validation_timestamp': '2025-11-19T12:40:10.380667', 'total_datasets': 8, 'validated_datasets': 8, 'failed_datasets': 0, 'warnings': [], 'errors': [], 'dataset_details': [{'dataset_name': 'gdp', 'file_name': 'bronze_gdp_raw.csv', 'checks_passed': ['file_exists_and_readable', 'row_count_match (actual=7311, expected=7311)', 'file_hash_match', 'required_columns_present', 'min_rows_met', 'year_valid', 'metric_column=ny_gdp_pcap_pp_kd (99.0% complete)'], 'checks_failed': [], 'warnings': [], 'status': 'PASSED'}, {'dataset_name': 'internet_penetration', 'file_name': 'bronze_internet_penetration_raw.csv', 'checks_passed': ['file_exists_and_readable', 'row_count_match (actual=7151, expected=7151)', 'file_hash_match', 'required_columns_present', 'min_rows_met', 'year_valid', 'metric_column=it_net_user_zs (100.0% complete)'], 'checks_failed': [], 'warnings': [], 'status': 'PASSED'}, {'dataset_name': 'mobile_subscriptions', 'file_name': 'bronze_mobile_subscriptions_raw.csv', 'checks_passed': ['file_exists_and_readable', 'row_count_match (actual=11045, expected=11045)', 'file_hash_match', 'required_columns_present', 'min_rows_met', 'year_valid', 'metric_column=it_cel_sets_p2 (100.0% complete)'], 'checks_failed': [], 'warnings': [], 'status': 'PASSED'}, {'dataset_name': 'patents', 'file_name': 'bronze_patents_raw.csv', 'checks_passed': ['file_exists_and_readable', 'row_count_match (actual=4276, expected=4276)', 'file_hash_match', 'required_columns_present', 'min_rows_met', 'year_valid', 'metric_column=ip_pat_resd (100.0% complete)'], 'checks_failed': [], 'warnings': [], 'status': 'PASSED'}, {'dataset_name': 'population', 'file_name': 'bronze_population_raw.csv', 'checks_passed': ['file_exists_and_readable', 'row_count_match (actual=58824, expected=58824)', 'file_hash_match', 'required_columns_present', 'min_rows_met', 'year_valid', 'metric_column=population_historical (100.0% complete)'], 'checks_failed': [], 'warnings': [], 'status': 'PASSED'}, {'dataset_name': 'publications', 'file_name': 'bronze_publications_raw.csv', 'checks_passed': ['file_exists_and_readable', 'row_count_match (actual=5670, expected=5670)', 'file_hash_match', 'required_columns_present', 'min_rows_met', 'year_valid', 'metric_column=ip_jrn_artc_sc (100.0% complete)'], 'checks_failed': [], 'warnings': [], 'status': 'PASSED'}, {'dataset_name': 'rd_researchers', 'file_name': 'bronze_rd_researchers_raw.csv', 'checks_passed': ['file_exists_and_readable', 'row_count_match (actual=2076, expected=2076)', 'file_hash_match', 'required_columns_present', 'min_rows_met', 'year_valid', 'metric_column=sp_pop_scie_rd_p6 (100.0% complete)'], 'checks_failed': [], 'warnings': [], 'status': 'PASSED'}, {'dataset_name': 'rd_spending', 'file_name': 'bronze_rd_spending_raw.csv', 'checks_passed': ['file_exists_and_readable', 'row_count_match (actual=2605, expected=2605)', 'file_hash_match', 'required_columns_present', 'min_rows_met', 'year_valid', 'metric_column=gb_xpd_rsdv_gd_zs (100.0% complete)'], 'checks_failed': [], 'warnings': [], 'status': 'PASSED'}], 'overall_status': 'PASSED'}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
+{"timestamp":"2025-11-19T12:40:10.482388Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019a9c20-db89-74af-b6eb-42a3aece83cc'), task_id='validate_bronze_data', dag_id='innovation_connectivity_ETL', run_id='manual__2025-11-19T12:39:49+00:00', try_number=1, dag_version_id=UUID('019a9c19-f018-73e8-a38d-9ee980602764'), map_index=-1, hostname='a68e6da98d03', context_carrier={}, task=<Task(PythonOperator): validate_bronze_data>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=0, start_date=datetime.datetime(2025, 11, 19, 12, 40, 8, 531676, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1360}

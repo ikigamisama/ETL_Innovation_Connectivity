@@ -1,0 +1,5 @@
+{"timestamp":"2025-11-19T06:25:06.258171Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-19T06:25:06.259580Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/master.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-19T06:25:14.458550Z","level":"info","event":"Dataset 'population' extracted and uploaded to S3.","logger":"task.stdout"}
+{"timestamp":"2025-11-19T06:25:14.458868Z","level":"info","event":"Metadata saved to '/bronze/population/year=2025/month=11/day=19/_metadata.json'.","logger":"task.stdout"}
+{"timestamp":"2025-11-19T06:25:14.460309Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
